@@ -1,0 +1,17 @@
+## Beskrivning
+En sida gjord av php samt lite javascript och kunna pressentera lite data
+## Språk,ramverk, och program
+* PHP
+* XAMPP
+
+# Utvecklignsdatabok
+Datum.Vad hände? Vad gick fel? Vad ska jag göra imorgon?
+
+## 17/12
+Sjuk som fan
+
+## 18/12
+laddade ner xampp gjorde en databas med myphpadmin och mySQL. Samt gjorde lite recrusiv programering i erlang där jag bekantade med mig med hur man gjorde recursive listor. Imon ska jag koppla databasen med php
+
+## 19/12
+koplade till databasen med php , men det gjorde att mySQL "inte kan skapa en ny förbindelse" samt står det att jag inte har en nytt lösen, då jag (wait for it ) gjort ett. Imon ska jag fixa detta problem med MySQL
