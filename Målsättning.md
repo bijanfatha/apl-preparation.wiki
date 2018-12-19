@@ -9,5 +9,5 @@
 # Biblotek
 *Active records
 
-#Prgoramerings Model
-*MVC
+# Prgoramerings Model
+* MVC
