@@ -5,3 +5,9 @@
 
 # DBMS
 * SQLite
+
+# Biblotek
+*Active records
+
+#Prgoramerings Model
+*MVC
