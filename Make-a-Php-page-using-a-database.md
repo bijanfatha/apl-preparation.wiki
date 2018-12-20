@@ -14,4 +14,8 @@ Sjuk som fan
 laddade ner xampp gjorde en databas med myphpadmin och mySQL. Samt gjorde lite recrusiv programering i erlang där jag bekantade med mig med hur man gjorde recursive listor. Imon ska jag koppla databasen med php
 
 ## 19/12
-koplade till databasen med php , men det gjorde att mySQL "inte kan skapa en ny förbindelse" samt står det att jag inte har en nytt lösen, då jag (wait for it ) gjort ett. Imon ska jag fixa detta problem med MySQL
+koplade till databasen med php , men det gjorde att mySQL "inte kan skapa en ny förbindelse" samt står det att jag inte har en nytt lösen, då jag (wait for it ) gjort ett. Imon ska jag fixa detta problem med MySQL.
+
+## 20/12
+det gick helt åtta helvätte med xampp. Det jag behövde göra för att fixa problemet var att gå in i config.ice.php för ändra i filen, men jag hade inte rätt tillstånd. Jag försökte andvända sudo direkt i vs code men det gick ej. sedan gick jag in i terminalen och försökte sudo nano... för att kunna ändra på filen men det gick inte heller. Så
+det visar sig att xampp på mac använder sig av en "nätverkshårdisk". Vilket gör att det hela skiter sig. Som lösning lämnade jag xampp bakom mig o h började med apache.
