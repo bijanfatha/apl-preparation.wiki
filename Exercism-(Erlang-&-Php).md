@@ -12,3 +12,8 @@ Innan lovet jobbade jag men självaste Erlang tutorial som fanns. Detta vissade 
 io:fwrite("HelloWorld").
 
 Men det Exercism ville ha var "helloworld". vilket gjorde mig lite pissed of att båda gör exact samma sak men min e mer correct. Efter detta fortsatte jag med att göra nästa övning vilket handlade om "leap year" där man skrev ett program som viste när det var ett leap year. Imon ska jag göra exercism med Php.
+
+
+### 11/1
+Gjorde en exercism övning kallad hamming. Då man har två dna sträningar, och den ena lite muterad. om man ska då hitta skilnaderna mellan dessa och testa det man gjort mot de färdiggjorda phpunit testerna.
+
